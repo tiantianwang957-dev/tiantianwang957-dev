@@ -1,10 +1,10 @@
 [![王湉甜 · AI 产品、运营与摄影](assets/cover.svg)](https://tiantianwang957-dev.github.io/work/)
 
+<a href="https://tiantianwang957-dev.github.io/work/"><img src="assets/work.svg" width="49%" alt="作品与履历"></a> <a href="https://tiantianwang957-dev.github.io/life/"><img src="assets/life.svg" width="49%" alt="个人与日常"></a>
+
 **首都经济贸易大学 · 工商管理**<br>京东产品实习 · 新浪微博策略运营实习
 
 我喜欢把产品方案做成能上手试的 Demo。可以先玩玩[汽车平台](https://tiantianwang957-dev.github.io/work/demo/usage-platform-full/index.html)，找出使用率偏低的门店，再切换角色，看看整改任务到了谁手上。
-
-**[浏览作品与履历 ↗](https://tiantianwang957-dev.github.io/work/)**　 ·　[逛逛我的个人主页 ↗](https://tiantianwang957-dev.github.io/life/)
 
 ## 产品项目
 
