@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1080" height="300" viewBox="0 0 1080 300" role="img" aria-label="王湉甜 · AI 产品与运营作品集">
+  <style>
+    text{font-family:"Microsoft YaHei","PingFang SC",sans-serif;fill:#fff9e9}
+    .type{font:600 21px Consolas,monospace;letter-spacing:3px;fill:#bdd4b7}
+    @media (prefers-reduced-motion:no-preference){#iris{animation:focus 6s ease-in-out infinite;transform-origin:center;transform-box:fill-box}@keyframes focus{0%,70%,100%{transform:rotate(0)}83%{transform:rotate(30deg)}}}
+  </style>
+  <defs>
+    <path id="blade" d="M-91-42A100 100 0 0 1-9-100L46-17H-12Z" stroke="#103e34" stroke-width="3"/>
+    <pattern id="dots" width="20" height="20" patternUnits="userSpaceOnUse"><circle cx="2" cy="2" r="1.4" fill="#bdd4b7" opacity=".3"/></pattern>
+  </defs>
+  <rect width="1080" height="300" rx="22" fill="#103e34"/>
+  <rect x="640" y="14" width="420" height="272" fill="url(#dots)"/>
+  <circle cx="64" cy="56" r="8" fill="#ff834b"/>
+  <text x="86" y="63" class="type">TIANTIAN WANG  /  PORTFOLIO</text>
+  <text x="50" y="169" font-weight="bold" font-size="88" letter-spacing="7">王湉甜</text>
+  <text x="56" y="249" font-weight="600" font-size="36">AI 产品　/　运营　/　摄影</text>
+  <g transform="translate(859 150)">
+    <path d="M-151-80V-109H-122M122-109H151V-80M151 80V109H122M-122 109H-151V80" stroke="#fff9e9" stroke-width="4" fill="none"/>
+    <circle r="116" stroke="#bdd4b7" stroke-width="6" stroke-dasharray="1 7" fill="none"/>
+    <g id="iris" fill="#bdd4b7" xmlns:xlink="http://www.w3.org/1999/xlink">
+      <use xlink:href="#blade"/><use xlink:href="#blade" transform="rotate(60)" fill="#fff9e9"/><use xlink:href="#blade" transform="rotate(120)" fill="#ff834b"/><use xlink:href="#blade" transform="rotate(180)"/><use xlink:href="#blade" transform="rotate(240)" fill="#fff9e9"/><use xlink:href="#blade" transform="rotate(300)" fill="#ff834b"/>
+    </g>
+    <circle r="39" fill="#103e34"/>
+    <path d="M-17-14L-4 0L-17 14M3 14H22" stroke="#fff9e9" stroke-width="5" fill="none"/>
+  </g>
+</svg>
